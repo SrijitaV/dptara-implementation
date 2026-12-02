@@ -48,6 +48,9 @@ and Jain's fairness index.
 Jain's fairness index measures resource distribution
 fairness, not the speed of load balancing.
 
+Energy per completed task is calculated separately for
+each run and then averaged across the five seeds.
+
 ## 6. Reproducibility
 
 Each experiment uses a fresh simulator instance.
